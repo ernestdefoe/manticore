@@ -1,19 +1,19 @@
 <?php
 
-use Ernestdefoe\Manticore\Api\Controller\RebuildController;
-use Ernestdefoe\Manticore\Api\Controller\StatusController;
-use Ernestdefoe\Manticore\Console\IndexCommand;
-use Ernestdefoe\Manticore\Provider\SearchProvider;
-use Ernestdefoe\Manticore\Search\Discussion\DiscussionIndexer;
-use Ernestdefoe\Manticore\Search\Discussion\FulltextFilter as DiscussionFulltextFilter;
-use Ernestdefoe\Manticore\Search\Discussion\ManticoreDiscussionSearcher;
-use Ernestdefoe\Manticore\Search\ManticoreSearchDriver;
-use Ernestdefoe\Manticore\Search\Post\FulltextFilter as PostFulltextFilter;
-use Ernestdefoe\Manticore\Search\Post\ManticorePostSearcher;
-use Ernestdefoe\Manticore\Search\Post\PostIndexer;
-use Ernestdefoe\Manticore\Search\User\FulltextFilter as UserFulltextFilter;
-use Ernestdefoe\Manticore\Search\User\ManticoreUserSearcher;
-use Ernestdefoe\Manticore\Search\User\UserIndexer;
+use ErnestDefoe\Manticore\Api\Controller\RebuildController;
+use ErnestDefoe\Manticore\Api\Controller\StatusController;
+use ErnestDefoe\Manticore\Console\IndexCommand;
+use ErnestDefoe\Manticore\Provider\SearchProvider;
+use ErnestDefoe\Manticore\Search\Discussion\DiscussionIndexer;
+use ErnestDefoe\Manticore\Search\Discussion\FulltextFilter as DiscussionFulltextFilter;
+use ErnestDefoe\Manticore\Search\Discussion\ManticoreDiscussionSearcher;
+use ErnestDefoe\Manticore\Search\ManticoreSearchDriver;
+use ErnestDefoe\Manticore\Search\Post\FulltextFilter as PostFulltextFilter;
+use ErnestDefoe\Manticore\Search\Post\ManticorePostSearcher;
+use ErnestDefoe\Manticore\Search\Post\PostIndexer;
+use ErnestDefoe\Manticore\Search\User\FulltextFilter as UserFulltextFilter;
+use ErnestDefoe\Manticore\Search\User\ManticoreUserSearcher;
+use ErnestDefoe\Manticore\Search\User\UserIndexer;
 use Flarum\Api\Resource\ForumResource;
 use Flarum\Api\Schema\Attribute;
 use Flarum\Discussion\Discussion;

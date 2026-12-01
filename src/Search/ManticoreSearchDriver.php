@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Manticore\Search;
+namespace ErnestDefoe\Manticore\Search;
 
 use Flarum\Search\AbstractDriver;
 

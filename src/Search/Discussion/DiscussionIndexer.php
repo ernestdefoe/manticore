@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Manticore\Search\Discussion;
+namespace ErnestDefoe\Manticore\Search\Discussion;
 
-use Ernestdefoe\Manticore\Search\AbstractIndexer;
-use Ernestdefoe\Manticore\Search\Post\PostIndexer;
+use ErnestDefoe\Manticore\Search\AbstractIndexer;
+use ErnestDefoe\Manticore\Search\Post\PostIndexer;
 use Flarum\Database\AbstractModel;
 use Flarum\Discussion\Discussion;
 use Illuminate\Database\Eloquent\Builder;

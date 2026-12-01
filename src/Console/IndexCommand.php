@@ -1,11 +1,11 @@
 <?php
 
-namespace Ernestdefoe\Manticore\Console;
+namespace ErnestDefoe\Manticore\Console;
 
-use Ernestdefoe\Manticore\Manticore;
-use Ernestdefoe\Manticore\Search\Discussion\DiscussionIndexer;
-use Ernestdefoe\Manticore\Search\Post\PostIndexer;
-use Ernestdefoe\Manticore\Search\User\UserIndexer;
+use ErnestDefoe\Manticore\Manticore;
+use ErnestDefoe\Manticore\Search\Discussion\DiscussionIndexer;
+use ErnestDefoe\Manticore\Search\Post\PostIndexer;
+use ErnestDefoe\Manticore\Search\User\UserIndexer;
 use Flarum\Console\AbstractCommand;
 use Symfony\Component\Console\Input\InputOption;
 

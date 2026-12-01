@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Manticore\Tests\integration\api;
+namespace ErnestDefoe\Manticore\Tests\integration\api;
 
 use Carbon\Carbon;
 use Flarum\Discussion\Discussion;

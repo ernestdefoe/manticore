@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Manticore\Search\Post;
+namespace ErnestDefoe\Manticore\Search\Post;
 
 use Flarum\Post\Filter\PostSearcher;
 

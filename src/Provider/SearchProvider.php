@@ -1,11 +1,11 @@
 <?php
 
-namespace Ernestdefoe\Manticore\Provider;
+namespace ErnestDefoe\Manticore\Provider;
 
-use Ernestdefoe\Manticore\Manticore;
-use Ernestdefoe\Manticore\Search\Discussion\ManticoreDiscussionSearcher;
-use Ernestdefoe\Manticore\Search\Post\ManticorePostSearcher;
-use Ernestdefoe\Manticore\Search\User\ManticoreUserSearcher;
+use ErnestDefoe\Manticore\Manticore;
+use ErnestDefoe\Manticore\Search\Discussion\ManticoreDiscussionSearcher;
+use ErnestDefoe\Manticore\Search\Post\ManticorePostSearcher;
+use ErnestDefoe\Manticore\Search\User\ManticoreUserSearcher;
 use Flarum\Discussion\Search\DiscussionSearcher;
 use Flarum\Foundation\AbstractServiceProvider;
 use Flarum\Post\Filter\PostSearcher;

@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Manticore\Search\User;
+namespace ErnestDefoe\Manticore\Search\User;
 
 use Flarum\User\Search\UserSearcher;
 

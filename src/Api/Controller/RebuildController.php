@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Manticore\Api\Controller;
+namespace ErnestDefoe\Manticore\Api\Controller;
 
-use Ernestdefoe\Manticore\Job\RebuildJob;
-use Ernestdefoe\Manticore\Manticore;
+use ErnestDefoe\Manticore\Job\RebuildJob;
+use ErnestDefoe\Manticore\Manticore;
 use Flarum\Http\RequestUtil;
 use Illuminate\Contracts\Queue\Queue;
 use Laminas\Diactoros\Response\JsonResponse;

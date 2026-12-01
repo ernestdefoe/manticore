@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Manticore\Search\Discussion;
+namespace ErnestDefoe\Manticore\Search\Discussion;
 
 use Flarum\Discussion\Search\DiscussionSearcher;
 

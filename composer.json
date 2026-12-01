@@ -22,12 +22,13 @@
     },
     "autoload": {
         "psr-4": {
-            "Ernestdefoe\\Manticore\\": "src/"
-        }
+            "ErnestDefoe\\Manticore\\": "src/"
+        },
+        "files": ["compat.php"]
     },
     "autoload-dev": {
         "psr-4": {
-            "Ernestdefoe\\Manticore\\Tests\\": "tests/"
+            "ErnestDefoe\\Manticore\\Tests\\": "tests/"
         }
     },
     "extra": {

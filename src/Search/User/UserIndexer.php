@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Manticore\Search\User;
+namespace ErnestDefoe\Manticore\Search\User;
 
-use Ernestdefoe\Manticore\Search\AbstractIndexer;
+use ErnestDefoe\Manticore\Search\AbstractIndexer;
 use Flarum\Database\AbstractModel;
 use Flarum\User\User;
 use Illuminate\Database\Eloquent\Builder;

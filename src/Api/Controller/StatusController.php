@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Manticore\Api\Controller;
+namespace ErnestDefoe\Manticore\Api\Controller;
 
-use Ernestdefoe\Manticore\Manticore;
+use ErnestDefoe\Manticore\Manticore;
 use Flarum\Http\RequestUtil;
 use Laminas\Diactoros\Response\JsonResponse;
 use Psr\Http\Message\ResponseInterface;

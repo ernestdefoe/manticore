@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Manticore;
+namespace ErnestDefoe\Manticore;
 
 use Flarum\Foundation\Config;
 use Flarum\Settings\SettingsRepositoryInterface;

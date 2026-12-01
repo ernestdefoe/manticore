@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Manticore\Search\User;
+namespace ErnestDefoe\Manticore\Search\User;
 
-use Ernestdefoe\Manticore\Manticore;
-use Ernestdefoe\Manticore\Search\AbstractFulltextFilter;
+use ErnestDefoe\Manticore\Manticore;
+use ErnestDefoe\Manticore\Search\AbstractFulltextFilter;
 use Flarum\Search\Database\DatabaseSearchState;
 use Flarum\User\Search\FulltextFilter as DatabaseFulltextFilter;
 
